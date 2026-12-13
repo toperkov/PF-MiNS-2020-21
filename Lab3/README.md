@@ -55,7 +55,7 @@ OSINT (*Open Source Intelligence*) znači prikupljanje i analizu podataka iz **j
 
 ### 3. Korisnička imena
 
-- [knowem.com](https://knowem.com/), [usersearch.org](https://usersearch.org/), [instantusername.com](https://instantusername.com/), [namecheckup.com](https://namecheckup.com/) — korisno za **vlastite** ili **fiktivne** handlove iz [osint_cilj_fiktivno.md](osint_cilj_fiktivno.md), ne za masovno „testiranje“ tuđih nadimaka.
+- [knowem.com](https://knowem.com/), [usersearch.com](https://usersearch.com/), [instantusername.com](https://instantusername.com/), [namecheckup.com](https://namecheckup.com/) — korisno za **vlastite** ili **fiktivne** handlove iz [osint_cilj_fiktivno.md](osint_cilj_fiktivno.md), ne za masovno „testiranje“ tuđih nadimaka.
 
 ### 4. Preglednik i profesionalni profili
 
